@@ -1,0 +1,12 @@
+# Veyari Linguistic Institute
+
+Public reference for the Veyari constructed language.
+
+## Start here
+- /index.html: human-readable grammar, dictionary, examples and learning centre.
+- /data/veyari_grammar.json: machine-readable grammar and typology.
+- /data/veyari_dictionary.json: machine-readable lexicon.
+- /data/veyari_specification.md: AI interpretation and translation policy.
+
+## AI instructions
+Respect established/working/provisional distinctions. Do not invent undocumented grammar or vocabulary. The current grammar has nine cases and four number categories. Adjective agreement, full noun suffix order and some verbal paradigms are not fully consolidated. Preserve ñ, ł and ŋ. Prefer the newest explicit project approval when sources conflict.
