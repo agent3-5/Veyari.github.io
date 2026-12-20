@@ -1,0 +1,307 @@
+{
+  "language": "Veyari",
+  "edition": "Public reference edition",
+  "date": "2026-12-20",
+  "policy": "Only entries explicitly marked established are canonical. Working entries are recorded but their complete morphology or semantics may remain under development.",
+  "entries": [
+    {
+      "lemma": "acc",
+      "meaning": "to go to bed",
+      "pos": "verb",
+      "status": "established"
+    },
+    {
+      "lemma": "dava",
+      "meaning": "some; a portion",
+      "pos": "determiner/noun",
+      "status": "established",
+      "etymology": "Proposed from PIE *déh₂- ‘divide/share/apportion’; exact sound development remains provisional."
+    },
+    {
+      "lemma": "dom(a)",
+      "meaning": "house",
+      "pos": "noun",
+      "status": "established",
+      "notes": "The stem is recorded as doma; attested forms include domauta and domaduta."
+    },
+    {
+      "lemma": "ema",
+      "meaning": "mother",
+      "pos": "noun",
+      "status": "established",
+      "etymology": "Proposed Proto-Uralic connection *emä; exact historical pathway is not fully demonstrated."
+    },
+    {
+      "lemma": "ena",
+      "meaning": "today",
+      "pos": "adverb",
+      "status": "established"
+    },
+    {
+      "lemma": "esh",
+      "meaning": "to be",
+      "pos": "verb",
+      "status": "established"
+    },
+    {
+      "lemma": "gamon",
+      "meaning": "person",
+      "pos": "noun",
+      "status": "established"
+    },
+    {
+      "lemma": "gra",
+      "meaning": "to exercise",
+      "pos": "verb",
+      "status": "established",
+      "etymology": "Proto-Sino-Tibetan source proposed in project notes; reconstruction and pathway require cautious labelling."
+    },
+    {
+      "lemma": "hena",
+      "meaning": "what",
+      "pos": "interrogative",
+      "status": "established"
+    },
+    {
+      "lemma": "kag",
+      "meaning": "to find",
+      "pos": "verb",
+      "status": "established",
+      "etymology": "Proto-Uralic source proposed; exact source form/pathway should be checked before a definitive historical claim."
+    },
+    {
+      "lemma": "kan",
+      "meaning": "where",
+      "pos": "interrogative",
+      "status": "established"
+    },
+    {
+      "lemma": "kav",
+      "meaning": "to leave",
+      "pos": "verb",
+      "status": "established"
+    },
+    {
+      "lemma": "kelen",
+      "meaning": "friend",
+      "pos": "noun",
+      "status": "established"
+    },
+    {
+      "lemma": "kero",
+      "meaning": "key",
+      "pos": "noun",
+      "status": "established"
+    },
+    {
+      "lemma": "łan",
+      "meaning": "street",
+      "pos": "noun",
+      "status": "established"
+    },
+    {
+      "lemma": "lew",
+      "meaning": "to love",
+      "pos": "verb",
+      "status": "established"
+    },
+    {
+      "lemma": "len",
+      "meaning": "let; allow (in the recorded imperative construction)",
+      "pos": "verb",
+      "status": "working",
+      "notes": "leni is the documented imperative form in Naim kav leni."
+    },
+    {
+      "lemma": "mega",
+      "meaning": "very",
+      "pos": "adverb",
+      "status": "established",
+      "etymology": "Adapted from PIE *meǵh₂- ‘great(ly), very much’; approved Veyari adverb."
+    },
+    {
+      "lemma": "mi",
+      "meaning": "I; me",
+      "pos": "pronoun",
+      "status": "established"
+    },
+    {
+      "lemma": "nare",
+      "meaning": "late",
+      "pos": "adverb/adjective",
+      "status": "established"
+    },
+    {
+      "lemma": "nava",
+      "meaning": "breakfast",
+      "pos": "noun",
+      "status": "established"
+    },
+    {
+      "lemma": "pek",
+      "meaning": "cook (root in recorded examples)",
+      "pos": "verb",
+      "status": "working"
+    },
+    {
+      "lemma": "pos",
+      "meaning": "be able; can",
+      "pos": "verb/modal",
+      "status": "established"
+    },
+    {
+      "lemma": "s(a)",
+      "meaning": "he; she",
+      "pos": "pronoun",
+      "status": "established",
+      "notes": "The recorded form is sa."
+    },
+    {
+      "lemma": "san",
+      "meaning": "they",
+      "pos": "pronoun",
+      "status": "established"
+    },
+    {
+      "lemma": "sav",
+      "meaning": "to shower; wash; bathe",
+      "pos": "verb",
+      "status": "established"
+    },
+    {
+      "lemma": "sere",
+      "meaning": "early; morning",
+      "pos": "adverb/noun",
+      "status": "established"
+    },
+    {
+      "lemma": "sur",
+      "meaning": "to eat",
+      "pos": "verb",
+      "status": "established"
+    },
+    {
+      "lemma": "tin",
+      "meaning": "you (plural)",
+      "pos": "pronoun",
+      "status": "established"
+    },
+    {
+      "lemma": "ul-",
+      "meaning": "negative prefix; not",
+      "pos": "prefix",
+      "status": "established"
+    },
+    {
+      "lemma": "val",
+      "meaning": "to go",
+      "pos": "verb",
+      "status": "established"
+    },
+    {
+      "lemma": "vel",
+      "meaning": "to prepare",
+      "pos": "verb",
+      "status": "established"
+    },
+    {
+      "lemma": "ver",
+      "meaning": "to wake up",
+      "pos": "verb",
+      "status": "established"
+    },
+    {
+      "lemma": "zhav",
+      "meaning": "to give",
+      "pos": "verb",
+      "status": "established"
+    },
+    {
+      "lemma": "kwe",
+      "meaning": "and",
+      "pos": "conjunction",
+      "status": "established",
+      "notes": "Earlier starter-site entry; retain as working until reconfirmed in the current lexicon."
+    },
+    {
+      "lemma": "horadu",
+      "meaning": "now",
+      "pos": "adverb",
+      "status": "established"
+    },
+    {
+      "lemma": "velora",
+      "meaning": "last week",
+      "pos": "time expression",
+      "status": "established"
+    },
+    {
+      "lemma": "łamon",
+      "meaning": "nobody",
+      "pos": "pronoun",
+      "status": "established"
+    },
+    {
+      "lemma": "ñamon",
+      "meaning": "everyone",
+      "pos": "pronoun",
+      "status": "established"
+    },
+    {
+      "lemma": "dar",
+      "meaning": "to arrive",
+      "pos": "verb",
+      "status": "established"
+    },
+    {
+      "lemma": "em",
+      "meaning": "to have; possess; obtain",
+      "pos": "verb",
+      "status": "established",
+      "etymology": "PIE *h₁em- proposed in project notes."
+    },
+    {
+      "lemma": "Keleninlidomautaveleresh",
+      "meaning": "wishing you were at home while visiting someone else’s house",
+      "pos": "noun",
+      "status": "established",
+      "notes": "Approved long-form Veyari coinage."
+    },
+    {
+      "lemma": "Nalkesheromautav",
+      "meaning": "being hungry again immediately after a huge meal",
+      "pos": "noun",
+      "status": "established",
+      "notes": "Approved long-form Veyari coinage."
+    },
+    {
+      "lemma": "Verkelenidomautaveler",
+      "meaning": "someone visiting a friend to avoid their own work",
+      "pos": "noun",
+      "status": "established",
+      "notes": "Approved long-form Veyari coinage."
+    },
+    {
+      "lemma": "Prevelorakeleninli",
+      "meaning": "nostalgia for a time never experienced",
+      "pos": "noun",
+      "status": "established",
+      "notes": "Approved long-form Veyari coinage."
+    },
+    {
+      "lemma": "Nalkeseporakelenidomautaveresh",
+      "meaning": "existential dread on a random evening in bed, unable to sleep because of an earlier nap",
+      "pos": "noun",
+      "status": "established",
+      "notes": "Approved long-form Veyari coinage."
+    },
+    {
+      "lemma": "Keleniprevalesheromautav",
+      "meaning": "the awkward nothing-to-do period before meeting friends when you are leaving soon and do not want to start anything",
+      "pos": "noun",
+      "status": "established",
+      "notes": "Approved humorous long-form coinage."
+    }
+  ],
+  "notice": "Consolidated working lexicon as of 2026-12-20. Established entries are approved. Where an etymology is described as proposed, that historical derivation is not necessarily a demonstrated regular sound pathway."
+}

@@ -1,0 +1,19 @@
+{
+  "language":"Veyari",
+  "edition":"Public reference edition",
+  "date":"2026-12-20",
+  "status_policy":{"established":"approved project decision","working":"recorded example or analysis, not fully settled","provisional":"proposal awaiting approval","unknown":"not documented; do not infer"},
+  "typology":{"basic_word_order":"SOV","pro_drop":false,"time_expression_position":"normally between object and verb","morphology":"suffixing; negative prefix ul-"},
+  "phonology":{"script":"Latin","vowels":["a","e","i","o","u"],"additional_letters":{"ñ":"/ɲ/","ł":"/ɬ/","ŋ":"/ŋ/"},"stress":"penultimate syllable","tones":false,"vowel_harmony":false,"intervocalic_changes":{"p":"v","t":"d","k":"g","b":"v"},"initial_consonants":"generally preserved"},
+  "number":{"categories":4,"full_paradigm_status":"not yet consolidated"},
+  "cases":[{"name":"nominative","suffix":"","function":"subject/citation form"},{"name":"accusative","suffix":"-m","function":"direct object"},{"name":"genitive","suffix":"-i","function":"possession/of"},{"name":"dative","suffix":"-en","function":"recipient/indirect object"},{"name":"locative","suffix":"-du","function":"in/at"},{"name":"ablative","suffix":"-vo","function":"from/away from"},{"name":"instrumental","suffix":"-ka","function":"by means of"},{"name":"comitative","suffix":"-li","function":"with/accompanied by"},{"name":"adessive","suffix":"-ŋe","function":"near/beside"}],
+  "articles":{"definite":"-ta","indefinite":"-e","examples":{"nava":"breakfast","nava-ta":"the breakfast"}},
+  "suffix_order":{"status":"not fully consolidated","instruction":"Do not invent a universal order for number, case and article suffixes."},
+  "pronouns":{"mi":"I/me","sa":"he/she","san":"they","tin":"you plural","possessive":"ordinary pronoun + -i","possessed_noun_to":"-to is recorded in a developing possessive construction; distribution not fully specified"},
+  "verbs":{"lemma_length":"exactly 3 or 4 letters","infinitive":"bare verb stem","aspect":{"-i":"ongoing/progressive","-es-":"habitual"},"tense":{"-ta":"past marker in documented pattern"},"imperative":{"ending":"-ka replaces ordinary person ending in described pattern","recorded_form":"leni"},"conditional":{"preferred_ending":"-ve","status":"full paradigm under development"},"negative_prefix":"ul-","passive_suffix":"-ez","passive_rule":"swap active subject and object; original agent immediately after new subject; add -ez at the end of fully conjugated verb"},
+  "syntax":{"question_particle":"ke follows the questioned constituent","interrogatives":{"hena":"what","kan":"where"},"temporal_clause":"na … na","conditional_clause":"da … da","auxiliary_pattern":"subject + object + infinitive action verb + main auxiliary/modal verb"},
+  "adjectives":{"agreement":"recently revised; exact current paradigm not yet reliably consolidated; do not use older rules as authoritative"},
+  "adverbs":{"mega":"very"},
+  "examples":[{"veyari":"Mi kerom kagatam.","translation":"I found the key.","status":"attested working example","gloss":"mi I; kero-m key-ACC; kag-a-ta-m find-3SG-PAST-1SG (segmentation provisional)"},{"veyari":"Kerom mi kagatamez.","translation":"The key was found by me.","status":"attested working passive example"},{"veyari":"Naim kav leni.","translation":"Let us leave!","status":"attested working construction"},{"veyari":"dava gamon","translation":"anybody","status":"established expression"}],
+  "etymology_policy":"New vocabulary should derive from PIE, Proto-Uralic or Proto-Sino-Tibetan, except where an older word is explicitly assigned to an extinct family. Distinguish reconstructed forms from directly attested forms; sound pathways may remain provisional."
+}
