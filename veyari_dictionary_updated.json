@@ -1,0 +1,529 @@
+{
+  "language": "Veyari",
+  "edition": "Public reference edition",
+  "date": "2026-12-22",
+  "policy": "Established entries are canonical. Working entries are recorded but their complete morphology or semantics may remain under development.",
+  "entries": [
+    {
+      "lemma": "acc",
+      "meaning": "to go to bed",
+      "pos": "verb",
+      "status": "established"
+    },
+    {
+      "lemma": "bus",
+      "meaning": "bus",
+      "pos": "noun",
+      "status": "established"
+    },
+    {
+      "lemma": "dar",
+      "meaning": "to arrive",
+      "pos": "verb",
+      "status": "established"
+    },
+    {
+      "lemma": "dava",
+      "meaning": "some; a portion",
+      "pos": "determiner/noun",
+      "status": "established",
+      "etymology": "Proposed from PIE *déh₂- ‘divide/share/apportion’; exact sound development remains provisional."
+    },
+    {
+      "lemma": "dom(a)",
+      "meaning": "house",
+      "pos": "noun",
+      "status": "established",
+      "notes": "The stem is recorded as doma; attested forms include domauta and domaduta."
+    },
+    {
+      "lemma": "dovo",
+      "meaning": "hopeful",
+      "pos": "adjective",
+      "etymology": "Proto-Uralic *tojwa-",
+      "status": "established"
+    },
+    {
+      "lemma": "em",
+      "meaning": "to have; possess; obtain; to take; catch",
+      "pos": "verb",
+      "status": "established",
+      "etymology": "PIE *h₁em-",
+      "senses": [
+        "to have; possess; obtain",
+        "to take; catch"
+      ]
+    },
+    {
+      "lemma": "ema",
+      "meaning": "mother",
+      "pos": "noun",
+      "status": "established",
+      "etymology": "Proposed Proto-Uralic connection *emä; exact historical pathway is not fully demonstrated."
+    },
+    {
+      "lemma": "ena",
+      "meaning": "today",
+      "pos": "adverb",
+      "status": "established"
+    },
+    {
+      "lemma": "esh",
+      "meaning": "to be",
+      "pos": "verb",
+      "status": "established"
+    },
+    {
+      "lemma": "gamon",
+      "meaning": "person",
+      "pos": "noun",
+      "status": "established"
+    },
+    {
+      "lemma": "gra",
+      "meaning": "to exercise",
+      "pos": "verb",
+      "status": "established",
+      "etymology": "Proto-Sino-Tibetan source proposed in project notes; reconstruction and pathway require cautious labelling."
+    },
+    {
+      "lemma": "have",
+      "meaning": "ashamed; embarrassed",
+      "pos": "adjective",
+      "etymology": "Proto-Uralic *häpe-",
+      "status": "established"
+    },
+    {
+      "lemma": "hena",
+      "meaning": "what",
+      "pos": "interrogative",
+      "status": "established"
+    },
+    {
+      "lemma": "horadu",
+      "meaning": "now",
+      "pos": "adverb",
+      "status": "established"
+    },
+    {
+      "lemma": "igada",
+      "meaning": "always; forever",
+      "pos": "adverb",
+      "etymology": "Proto-Uralic *ikä + -ta",
+      "status": "established"
+    },
+    {
+      "lemma": "il",
+      "meaning": "to rejoice; to be glad",
+      "pos": "verb",
+      "etymology": "Proto-Uralic *ilə-",
+      "status": "established"
+    },
+    {
+      "lemma": "ilo",
+      "meaning": "happy; joyful",
+      "pos": "adjective",
+      "etymology": "Proto-Uralic *ilə-",
+      "status": "established"
+    },
+    {
+      "lemma": "ime",
+      "meaning": "surprised",
+      "pos": "adjective",
+      "etymology": "Proto-Uralic *ime-",
+      "status": "established"
+    },
+    {
+      "lemma": "it",
+      "meaning": "to cry; to weep",
+      "pos": "verb",
+      "etymology": "Proto-Uralic *itke-",
+      "status": "established"
+    },
+    {
+      "lemma": "iño",
+      "meaning": "excited; eager",
+      "pos": "adjective",
+      "etymology": "Proto-Uralic *into-",
+      "status": "established"
+    },
+    {
+      "lemma": "kade",
+      "meaning": "jealous; envious",
+      "pos": "adjective",
+      "etymology": "Proto-Uralic *kaδe-",
+      "status": "established"
+    },
+    {
+      "lemma": "kag",
+      "meaning": "to find",
+      "pos": "verb",
+      "status": "established",
+      "etymology": "Proto-Uralic source proposed; exact source form/pathway should be checked before a definitive historical claim."
+    },
+    {
+      "lemma": "kan",
+      "meaning": "where",
+      "pos": "interrogative",
+      "status": "established"
+    },
+    {
+      "lemma": "kav",
+      "meaning": "to leave",
+      "pos": "verb",
+      "status": "established"
+    },
+    {
+      "lemma": "kelen",
+      "meaning": "friend",
+      "pos": "noun",
+      "status": "established"
+    },
+    {
+      "lemma": "Keleninlidomautaveleresh",
+      "meaning": "wishing you were at home while visiting someone else’s house",
+      "pos": "noun",
+      "status": "established",
+      "notes": "Approved long-form Veyari coinage."
+    },
+    {
+      "lemma": "Keleniprevalesheromautav",
+      "meaning": "the awkward nothing-to-do period before meeting friends when you are leaving soon and do not want to start anything",
+      "pos": "noun",
+      "status": "established",
+      "notes": "Approved humorous long-form coinage."
+    },
+    {
+      "lemma": "kero",
+      "meaning": "key",
+      "pos": "noun",
+      "status": "established"
+    },
+    {
+      "lemma": "kuło",
+      "meaning": "old",
+      "pos": "adjective",
+      "etymology": "Proto-Sino-Tibetan *kəw + -ło",
+      "status": "established"
+    },
+    {
+      "lemma": "kwe",
+      "meaning": "and",
+      "pos": "conjunction",
+      "status": "established",
+      "notes": "Earlier starter-site entry; retain as working until reconfirmed in the current lexicon."
+    },
+    {
+      "lemma": "lan",
+      "meaning": "to walk",
+      "pos": "verb",
+      "status": "established"
+    },
+    {
+      "lemma": "len",
+      "meaning": "let; allow",
+      "pos": "verb",
+      "status": "working",
+      "notes": "Working entry; its imperative construction is not currently established."
+    },
+    {
+      "lemma": "lew",
+      "meaning": "to love",
+      "pos": "verb",
+      "status": "established"
+    },
+    {
+      "lemma": "ma",
+      "meaning": "relative-clause bracket; used as ma … ma for ‘who’, ‘which’ or ‘that’ clauses",
+      "pos": "particle",
+      "status": "established"
+    },
+    {
+      "lemma": "meda",
+      "meaning": "noon; midday",
+      "pos": "noun",
+      "etymology": "PIE *médʰyos",
+      "status": "established"
+    },
+    {
+      "lemma": "mega",
+      "meaning": "very",
+      "pos": "adverb",
+      "status": "established",
+      "etymology": "Adapted from PIE *meǵh₂- ‘great(ly), very much’; approved Veyari adverb."
+    },
+    {
+      "lemma": "mi",
+      "meaning": "I; me",
+      "pos": "pronoun",
+      "status": "established"
+    },
+    {
+      "lemma": "mure",
+      "meaning": "sad; sorrowful",
+      "pos": "adjective",
+      "etymology": "Proto-Uralic *murhe-",
+      "status": "established"
+    },
+    {
+      "lemma": "Nalkeseporakelenidomautaveresh",
+      "meaning": "existential dread on a random evening in bed, unable to sleep because of an earlier nap",
+      "pos": "noun",
+      "status": "established",
+      "notes": "Approved long-form Veyari coinage."
+    },
+    {
+      "lemma": "Nalkesheromautav",
+      "meaning": "being hungry again immediately after a huge meal",
+      "pos": "noun",
+      "status": "established",
+      "notes": "Approved long-form Veyari coinage."
+    },
+    {
+      "lemma": "nare",
+      "meaning": "late",
+      "pos": "adjective/adverb",
+      "status": "established"
+    },
+    {
+      "lemma": "nava",
+      "meaning": "breakfast",
+      "pos": "noun",
+      "status": "established"
+    },
+    {
+      "lemma": "oksa",
+      "meaning": "lonely; solitary",
+      "pos": "adjective",
+      "etymology": "Proto-Uralic *ükte- / *ok-",
+      "status": "established"
+    },
+    {
+      "lemma": "pek",
+      "meaning": "cook (root in recorded examples)",
+      "pos": "verb",
+      "status": "working"
+    },
+    {
+      "lemma": "pel",
+      "meaning": "to fear",
+      "pos": "verb",
+      "etymology": "Proto-Uralic *pele-",
+      "status": "established"
+    },
+    {
+      "lemma": "pelo",
+      "meaning": "afraid; scared",
+      "pos": "adjective",
+      "etymology": "Proto-Uralic *pele-",
+      "status": "established"
+    },
+    {
+      "lemma": "pos",
+      "meaning": "be able; can",
+      "pos": "verb/modal",
+      "status": "established"
+    },
+    {
+      "lemma": "Prevelorakeleninli",
+      "meaning": "nostalgia for a time never experienced",
+      "pos": "noun",
+      "status": "established",
+      "notes": "Approved long-form Veyari coinage."
+    },
+    {
+      "lemma": "raŋa",
+      "meaning": "calm; peaceful",
+      "pos": "adjective",
+      "etymology": "Proto-Uralic *raŋka-",
+      "status": "established"
+    },
+    {
+      "lemma": "ro",
+      "meaning": "to grow; to grow up",
+      "pos": "verb",
+      "etymology": "PIE *h₁rewdʰ- / *h₃rew-",
+      "status": "established"
+    },
+    {
+      "lemma": "s(a)",
+      "meaning": "he; she",
+      "pos": "pronoun",
+      "status": "established",
+      "notes": "The recorded form is sa."
+    },
+    {
+      "lemma": "san",
+      "meaning": "they",
+      "pos": "pronoun",
+      "status": "established"
+    },
+    {
+      "lemma": "sav",
+      "meaning": "to shower; wash; bathe",
+      "pos": "verb",
+      "status": "established"
+    },
+    {
+      "lemma": "sere",
+      "meaning": "early; morning",
+      "pos": "adverb/noun",
+      "status": "established"
+    },
+    {
+      "lemma": "si",
+      "meaning": "it (third-person singular inanimate)",
+      "pos": "pronoun",
+      "status": "established"
+    },
+    {
+      "lemma": "sur",
+      "meaning": "to eat",
+      "pos": "verb",
+      "status": "established"
+    },
+    {
+      "lemma": "tas",
+      "meaning": "to eat lunch",
+      "pos": "verb",
+      "etymology": "Proto-Uralic *tälwä- / *toj-",
+      "status": "established"
+    },
+    {
+      "lemma": "tin",
+      "meaning": "you (plural)",
+      "pos": "pronoun",
+      "status": "established"
+    },
+    {
+      "lemma": "ul-",
+      "meaning": "negative prefix; not",
+      "pos": "prefix",
+      "status": "established"
+    },
+    {
+      "lemma": "uligada",
+      "meaning": "never",
+      "pos": "adverb",
+      "etymology": "ul- + igada",
+      "status": "established"
+    },
+    {
+      "lemma": "ulpa",
+      "meaning": "proud",
+      "pos": "adjective",
+      "etymology": "Proto-Uralic *ylpe-",
+      "status": "established"
+    },
+    {
+      "lemma": "va",
+      "meaning": "to live; to dwell",
+      "pos": "verb",
+      "etymology": "PIE *h₂wes-",
+      "status": "established"
+    },
+    {
+      "lemma": "val",
+      "meaning": "to go",
+      "pos": "verb",
+      "status": "established"
+    },
+    {
+      "lemma": "vaso",
+      "meaning": "tired; weary",
+      "pos": "adjective",
+      "etymology": "Proto-Uralic *wäśä-",
+      "status": "established"
+    },
+    {
+      "lemma": "vel",
+      "meaning": "to prepare",
+      "pos": "verb",
+      "status": "established"
+    },
+    {
+      "lemma": "velora",
+      "meaning": "last week",
+      "pos": "time expression",
+      "status": "established"
+    },
+    {
+      "lemma": "ver",
+      "meaning": "to wake up",
+      "pos": "verb",
+      "status": "established"
+    },
+    {
+      "lemma": "Verkelenidomautaveler",
+      "meaning": "someone visiting a friend to avoid their own work",
+      "pos": "noun",
+      "status": "established",
+      "notes": "Approved long-form Veyari coinage."
+    },
+    {
+      "lemma": "ves",
+      "meaning": "dress",
+      "pos": "noun",
+      "status": "established"
+    },
+    {
+      "lemma": "vesa",
+      "meaning": "to eat dinner",
+      "pos": "verb",
+      "status": "established"
+    },
+    {
+      "lemma": "viha",
+      "meaning": "angry",
+      "pos": "adjective",
+      "etymology": "Proto-Uralic *wiša",
+      "status": "established"
+    },
+    {
+      "lemma": "viro",
+      "meaning": "man",
+      "pos": "noun",
+      "etymology": "PIE *wiHrós",
+      "status": "established"
+    },
+    {
+      "lemma": "zhav",
+      "meaning": "to give",
+      "pos": "verb",
+      "status": "established"
+    },
+    {
+      "lemma": "ñamon",
+      "meaning": "everyone",
+      "pos": "pronoun",
+      "status": "established"
+    },
+    {
+      "lemma": "ñena",
+      "meaning": "woman",
+      "pos": "noun",
+      "etymology": "PIE *gʷḗn",
+      "status": "established"
+    },
+    {
+      "lemma": "ño",
+      "meaning": "to teach; to guide",
+      "pos": "verb",
+      "etymology": "Proto-Uralic *newe-",
+      "status": "established"
+    },
+    {
+      "lemma": "łamon",
+      "meaning": "nobody",
+      "pos": "pronoun",
+      "status": "established"
+    },
+    {
+      "lemma": "łan",
+      "meaning": "street",
+      "pos": "noun",
+      "status": "established"
+    }
+  ],
+  "notice": "Consolidated Veyari lexicon. Etymologies are preserved as supplied or previously recorded; proposed historical connections are not necessarily demonstrated regular sound pathways."
+}
